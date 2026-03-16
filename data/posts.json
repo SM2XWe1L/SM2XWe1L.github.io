@@ -1,0 +1,75 @@
+[
+  {
+    "id": "welcome-to-my-blog",
+    "title": "欢迎来到我的博客",
+    "category": "生活",
+    "date": "2026-03-16",
+    "excerpt": "这是我的第一篇博客文章，我想在这里分享一下创建这个博客的初衷和未来计划�?,
+    "content": "<h2>🎉 开篇寄�?/h2><p>你好！欢迎来到我的个人博客。经过一番设计和开发，这个网站终于上线了�?/p><h2>💡 为什么创建这个博�?/h2><p>我一直想有一个属于自己的空间，可以：</p><ul><li>记录学习心得和技术笔�?/li><li>分享项目经验和踩过的�?/li><li>写下生活中的感悟和思�?/li><li>与志同道合的朋友交流</li></ul><h2>🚀 未来计划</h2><p>接下来我会定期更新内容，涵盖技术教程、项目分享、书评影评等多个方面。希望能对你有所帮助�?/p><p>如果你有任何建议或想法，欢迎通过页面底部的联系方式找到我�?/p>",
+    "tags": ["博客", "开�?, "生活"],
+    "image": "assets/default-post.svg",
+    "views": 128,
+    "readTime": 3
+  },
+  {
+    "id": "modern-web-design-trends",
+    "title": "2026 年现代网页设计趋�?,
+    "category": "技�?,
+    "date": "2026-03-15",
+    "excerpt": "探索 2026 年最前沿的网页设计趋势，包括玻璃拟态、渐变色彩、微交互等热门设计元素�?,
+    "content": "<h2>🎨 设计趋势概览</h2><p>网页设计一直在不断演进�?026 年有几个明显的趋势值得关注�?/p><h3>1. 玻璃拟�?(Glassmorphism)</h3><p>半透明背景配合模糊效果，创造出层次感和深度�?/p><h3>2. 渐变色彩</h3><p>大胆的渐变色带给人视觉冲击力，同时保持优雅�?/p><h3>3. 微交�?/h3><p>细腻的动画和反馈让用户体验更加流畅自然�?/p><h2>💻 实现技�?/h2><p>使用 CSS �?backdrop-filter 属性可以轻松实现玻璃效果：</p><pre><code>.glass {<br>  background: rgba(255, 255, 255, 0.1);<br>  backdrop-filter: blur(10px);<br>  border: 1px solid rgba(255, 255, 255, 0.2);<br>}</code></pre>",
+    "tags": ["设计", "CSS", "前端"],
+    "image": "assets/default-post.svg",
+    "views": 256,
+    "readTime": 8
+  },
+  {
+    "id": "javascript-async-await-guide",
+    "title": "JavaScript Async/Await 完全指南",
+    "category": "技�?,
+    "date": "2026-03-10",
+    "excerpt": "深入理解 JavaScript 的异步编程，�?Promise �?Async/Await，掌握现代异步处理的最佳实践�?,
+    "content": "<h2>📚 异步编程基础</h2><p>JavaScript 的异步编程是每位开发者必须掌握的技能�?/p><h3>Promise 基础</h3><p>Promise 是异步操作的抽象表示，有三种状态：</p><ul><li>Pending（进行中�?/li><li>Fulfilled（已成功�?/li><li>Rejected（已失败�?/li></ul><h3>Async/Await 语法</h3><pre><code>async function fetchData() {<br>  try {<br>    const response = await fetch('/api/data');<br>    const data = await response.json();<br>    return data;<br>  } catch (error) {<br>    console.error('Error:', error);<br>  }<br>}</code></pre><h2>🎯 最佳实�?/h2><p>1. 总是使用 try-catch 处理错误</p><p>2. 避免在循环中使用 await</p><p>3. 使用 Promise.all 并行处理多个异步操作</p>",
+    "tags": ["JavaScript", "异步", "教程"],
+    "image": "assets/default-post.svg",
+    "views": 432,
+    "readTime": 12
+  },
+  {
+    "id": "my-productivity-setup",
+    "title": "我的生产力工具配�?,
+    "category": "效率",
+    "date": "2026-03-05",
+    "excerpt": "分享我日常使用的生产力工具和配置，包括开发环境、笔记系统、时间管理方法等�?,
+    "content": "<h2>🛠�?开发环�?/h2><p>我的主力开发工具：</p><ul><li><strong>编辑�?</strong> VS Code + 各种插件</li><li><strong>终端:</strong> Warp / iTerm2</li><li><strong>版本控制:</strong> Git + GitHub</li></ul><h2>📝 笔记系统</h2><p>使用 Obsidian 构建第二大脑，采�?Zettelkasten 方法�?/p><h2>�?时间管理</h2><p>番茄工作�?+ 时间块规划，保持专注和高效�?/p><h2>🎯 核心原则</h2><p>工具只是手段，关键是建立可持续的工作流程。不要过度追求工具，而忽略了实际产出�?/p>",
+    "tags": ["效率", "工具", "工作�?],
+    "image": "assets/default-post.svg",
+    "views": 189,
+    "readTime": 6
+  },
+  {
+    "id": "book-review-atomic-habits",
+    "title": "《原子习惯》读书笔�?,
+    "category": "读书",
+    "date": "2026-02-28",
+    "excerpt": "James Clear 的《原子习惯》是一本改变我思维方式的书，这里分享我的核心收获和实践方法�?,
+    "content": "<h2>📖 核心观点</h2><p>微小的改变，长期的复利效应�?/p><h2>🔄 习惯养成四定�?/h2><ol><li><strong>让它显而易�?/strong> - 环境设计</li><li><strong>让它有吸引力</strong> - 习惯叠加</li><li><strong>让它简便易�?/strong> - 两分钟规�?/li><li><strong>让它令人愉悦</strong> - 即时奖励</li></ol><h2>💡 我的实践</h2><p>读完这本书后，我开始：</p><ul><li>每天早上写晨间日�?/li><li>使用习惯追踪�?/li><li>关注系统而非目标</li></ul><h2>🎯 总结</h2><p>习惯不是靠意志力，而是靠系统设计。改变身份认同，而非仅仅改变行为�?/p>",
+    "tags": ["读书", "习惯", "自我提升"],
+    "image": "assets/default-post.svg",
+    "views": 312,
+    "readTime": 10
+  },
+  {
+    "id": "docker-beginner-guide",
+    "title": "Docker 入门教程",
+    "category": "技�?,
+    "date": "2026-02-20",
+    "excerpt": "从零开始学�?Docker，理解容器化概念，掌握基本命令和 Dockerfile 编写�?,
+    "content": "<h2>🐳 什么是 Docker</h2><p>Docker 是一个容器化平台，让应用可以在任何环境中一致运行�?/p><h2>📦 核心概念</h2><ul><li><strong>镜像 (Image):</strong> 应用的只读模�?/li><li><strong>容器 (Container):</strong> 镜像的运行实�?/li><li><strong>Dockerfile:</strong> 构建镜像的脚�?/li></ul><h2>🔧 常用命令</h2><pre><code># 拉取镜像<br>docker pull nginx<br><br># 运行容器<br>docker run -d -p 80:80 nginx<br><br># 查看容器<br>docker ps<br><br># 停止容器<br>docker stop &lt;container-id&gt;</code></pre><h2>📝 编写 Dockerfile</h2><pre><code>FROM node:18<br>WORKDIR /app<br>COPY package*.json ./<br>RUN npm install<br>COPY . .<br>EXPOSE 3000<br>CMD [\"npm\", \"start\"]</code></pre>",
+    "tags": ["Docker", "容器", "DevOps"],
+    "image": "assets/default-post.svg",
+    "views": 567,
+    "readTime": 15
+  }
+]
+
